@@ -1,1 +1,1 @@
-![img](prtsc.jpg)
+![img](prtsc.png)
