@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: df37136bdbf691b46bc004787ad95787
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - applePrefab: {fileID: 196522457555787708, guid: d8221123769748647a6ff44d05682c2b, type: 3}
+  - bombPrefab: {fileID: 226147179902597925, guid: ae1ea4d7bd6c8bb45b5b84d5aeb67d1d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
